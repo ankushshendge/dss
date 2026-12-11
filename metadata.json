@@ -1,0 +1,6 @@
+{
+  "name": "Dreemwall Software Solutions",
+  "description": "Premium software, web, and application development services along with data analytics and digital marketing solutions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
